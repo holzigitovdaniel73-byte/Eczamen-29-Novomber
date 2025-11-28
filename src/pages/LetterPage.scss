@@ -1,0 +1,95 @@
+   
+    .new-scidki {
+        width: 400px;
+      background: #fff;
+      padding: 20px;
+      border-radius: 14px;
+      position: relative;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+      transition: 0.3s ease;
+      margin: 0 auto;
+
+      
+
+      &:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+      }
+
+      .tovar-dni {
+        position: absolute;
+        top: -10px;
+        left: 0;
+        background: #25c275;
+        padding: 4px 12px;
+        border-radius: 12px;
+        color: #fff;
+
+        h6 {
+          font-size: 12px;
+          margin: 0;
+        }
+      }
+
+      .bissiclon {
+        width: 100%;
+        height: 90px;
+        object-fit: contain;
+        margin-top: 20px;
+      }
+
+      p {
+        color: #1dbf74;
+        margin: 10px 0;
+        font-size: 14px;
+      }
+
+      .jyldyz {
+        display: flex;
+        gap: 4px;
+     padding: 0px 130px;
+
+        img {
+          width: 18px;
+        }
+      }
+
+      span {
+        font-size: 15px;
+        font-weight: 600;
+        display: block;
+        line-height: 20px;
+        height: 45px;
+      }
+
+      ul {
+        margin: 8px 0 15px;
+        padding: 10px;
+        list-style: none;
+
+        li {
+          font-size: 13px;
+          margin-bottom: 3px;
+          color: #595959;
+        }
+      }
+
+      h2 {
+        font-size: 20px;
+        font-weight: 700;
+      }
+
+      h4 {
+        text-decoration: line-through;
+        color: red;
+        font-size: 14px;
+        margin-top: -5px;
+      }
+
+      .cnopca {
+        width: 42px;
+        height: 42px;
+        margin-top: 5px;
+        cursor: pointer;
+      }
+    }

@@ -1,0 +1,129 @@
+
+.partner-section {
+  max-width: 1300px; 
+  margin: 0 auto; 
+  padding: 40px 20px; 
+  background-color: #f7f5f5; 
+}
+
+.partner-header {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  margin-bottom: 30px;
+
+  @media (max-width:550px) {
+    flex-wrap: wrap;
+  }
+
+  .partner-title {
+    font-size: 32px;
+    font-weight: 500;
+    color: #333333; 
+  }
+}
+
+.partner-nav {
+  display: flex;
+  gap: 10px;
+  
+  .nav-btn {
+    width: 40px;
+    height: 40px;
+    border: 1px solid #e0e0e0;
+    background-color: transparent;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+    color: #a0a0a0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.3s, color 0.3s;
+
+    &:hover {
+      background-color: #f5f5f5;
+      color: #333333;
+    }
+  }
+}
+
+.bank-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr); 
+  gap: 20px 10px; 
+  align-items: center; 
+  justify-items: center; 
+}
+
+.partner-link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80px; 
+
+  .partner-logo {
+    max-width: 100%;
+    max-height: 100%;
+    height: auto;
+    opacity: 0.8;
+    transition: opacity 0.3s;
+
+    &:hover {
+      opacity: 1;
+    }
+  }
+}
+
+@media (max-width: 1728px) {
+  .bank-grid {
+    grid-template-columns: repeat(5, 1fr); 
+  }
+}
+
+@media (max-width: 882px) {
+  .bank-grid {
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 15px 10px;
+  }
+  .partner-header {
+      .partner-title {
+          font-size: 28px;
+      }
+  }
+}
+
+@media (max-width: 768px) {
+  .bank-grid {
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 15px;
+  }
+  .partner-section {
+    padding: 30px 15px;
+  }
+  .partner-header {
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 576px) {
+  .partner-header {
+    flex-direction: column; 
+    align-items: flex-start;
+    .partner-nav {
+        margin-top: 15px;
+    }
+  }
+
+  .bank-grid {
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 25px 10px;
+    .partner-logo {
+      max-width: 80%;
+    }
+  }
+  
+  .partner-link {
+      height: 60px;
+  }
+}

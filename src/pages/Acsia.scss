@@ -1,0 +1,234 @@
+.wrapper {
+  width: 100%;
+  font-family: "Inter", sans-serif;
+
+  .new-acsia {
+    width: 90%;
+    margin: auto;
+
+
+    h1 {
+      font-size: 32px;
+      font-weight: 700;
+    }
+
+    hr {
+      opacity: 0.3;
+    }
+
+    .tabletci {
+      margin-top: 30px;
+      display: flex;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+
+    // -------- КАРТОЧКАЛАР --------
+    .new-scidki,
+    .new-scidki-01,
+    .new-scidki-02,
+    .new-scidki-03,
+    .new-scidki-04,
+    .new-scidki-05,
+    .new-scidki-06,
+    .new-scidki-07,
+    .new-scidki-08,
+    .new-scidki-09 {
+      background: #fff;
+      padding: 20px;
+      border-radius: 14px;
+      position: relative;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+      transition: 0.3s ease;
+
+
+      &:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+      }
+
+      .tovar-dni {
+        position: absolute;
+        top: -10px;
+        left: 0;
+        background: #25c275;
+        padding: 4px 12px;
+        border-radius: 12px;
+        color: #fff;
+
+        h6 {
+          font-size: 12px;
+          margin: 0;
+        }
+      }
+
+      .bissiclon {
+        width: 100%;
+        height: 90px;
+        object-fit: contain;
+        margin-top: 20px;
+      }
+
+      p {
+        color: #1dbf74;
+        margin: 10px 0;
+        font-size: 14px;
+      }
+
+      .jyldyz {
+        display: flex;
+        gap: 4px;
+        margin-bottom: 10px;
+
+        img {
+          width: 18px;
+        }
+      }
+
+      span {
+        font-size: 15px;
+        font-weight: 600;
+        display: block;
+        line-height: 20px;
+        height: 45px;
+      }
+
+      ul {
+        margin: 8px 0 15px;
+        padding: 10px;
+        list-style: none;
+
+        li {
+          font-size: 13px;
+          margin-bottom: 3px;
+          color: #595959;
+        }
+      }
+
+      h2 {
+        font-size: 20px;
+        font-weight: 700;
+      }
+
+      h4 {
+        text-decoration: line-through;
+        color: red;
+        font-size: 14px;
+        margin-top: -5px;
+      }
+
+      .cnopca {
+        width: 42px;
+        height: 42px;
+        margin-top: 5px;
+        cursor: pointer;
+      }
+    }
+  }
+}
+
+
+@media (max-width: 1280px) {
+  .new-acsia {
+    width: 95%;
+    margin: auto;
+
+    h1 {
+      font-size: 28px;
+    }
+
+    .tabletci {
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .new-scidki {
+      width: 260px;  
+      padding: 18px;
+
+      .bissiclon {
+        height: 80px;
+      }
+
+      span {
+        font-size: 14px;
+      }
+
+      ul li {
+        font-size: 12px;
+      }
+
+      h2 {
+        font-size: 18px;
+      }
+    }
+  }
+}
+
+
+@media (max-width: 360px) {
+  .new-acsia {
+    width: 100%;
+    padding: 0 12px;
+
+    h1 {
+      font-size: 22px;
+      text-align: center;
+    }
+
+    .tabletci {
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .new-scidki {
+      width: 100%;
+      padding: 16px;
+      border-radius: 10px;
+
+      .tovar-dni {
+        padding: 3px 10px;
+
+        h6 {
+          font-size: 11px;
+        }
+      }
+
+      .bissiclon {
+        height: 70px;
+      }
+
+      p {
+        font-size: 13px;
+        margin: 8px 0;
+      }
+
+      .jyldyz img {
+        width: 16px;
+      }
+
+      span {
+        font-size: 13px;
+        height: auto;
+      }
+
+      ul li {
+        font-size: 12px;
+      }
+
+      h2 {
+        font-size: 16px;
+      }
+
+      h4 {
+        font-size: 12px;
+      }
+
+      .cnopca {
+        width: 38px;
+        height: 38px;
+      }
+    }
+  }
+}

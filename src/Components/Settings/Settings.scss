@@ -1,0 +1,69 @@
+.settings-page {
+  width: 100%;
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: 'Inter', sans-serif;
+
+  h1 {
+    font-size: 28px;
+    margin-bottom: 30px;
+  }
+
+  .setting-block {
+    background: #fff;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+    margin-bottom: 25px;
+
+    h3 {
+      font-size: 20px;
+      margin-bottom: 15px;
+    }
+
+    label {
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 15px;
+      font-size: 15px;
+      font-weight: 500;
+
+      input {
+        padding: 10px;
+        margin-top: 5px;
+        border-radius: 8px;
+        border: 1px solid #dcdcdc;
+        font-size: 15px;
+      }
+    }
+
+    .notify {
+      label {
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
+
+        input {
+          width: 18px;
+          height: 18px;
+        }
+      }
+    }
+
+    .save-btn {
+      padding: 10px 20px;
+      background: #3a8bff;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 15px;
+      cursor: pointer;
+      margin-top: 10px;
+
+      &:hover {
+        background: #2174e5;
+      }
+    }
+  }
+}

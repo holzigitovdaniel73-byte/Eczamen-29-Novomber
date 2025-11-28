@@ -1,0 +1,285 @@
+.footer {
+
+  background: linear-gradient(90deg, #004b8d, #00c6a7);
+  color: white;
+  padding: 0px 200px;
+  font-family: Arial, sans-serif;
+
+  /* ==============================
+     TOP PART
+  ============================== */
+  .footer-top {
+    background: white;
+    color: #222;
+    border-radius: 5px;
+    padding: 60px;
+    margin-bottom: 40px;
+    width: 100%;
+    max-width: 1520px;
+    height: auto;
+
+    h3 {
+      font-size: 20px;
+      margin-bottom: 25px;
+      padding: 0px 60px;
+      text-align: center;
+    }
+
+    .footer-form {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+
+      input {
+        padding: 10px;
+        border-radius: 20px;
+        border: 1px solid #ccc;
+        width: 375px;
+        height: 50px;
+      }
+
+      button {
+        width: 242px;
+        height: 46px;
+        background: #00c6a7;
+        color: white;
+        border: none;
+        padding: 10px 25px;
+        border-radius: 25px;
+        cursor: pointer;
+        transition: 0.3s;
+
+        &:hover {
+          background: #009f8a;
+        }
+      }
+    }
+
+    .footer-agree {
+      font-size: 12px;
+      margin-top: 10px;
+      text-align: center;
+
+      a {
+        color: #00c6a7;
+        text-decoration: underline;
+      }
+    }
+  }
+
+  /* ==============================
+     BOTTOM PART
+  ============================== */
+  .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding-bottom: 20px;
+
+    .footer-left {
+      margin-top: -20px;
+      margin-left: 0;
+
+      img {
+        margin-left: 0;
+        margin-top: 20px;
+      }
+
+      h4 {
+        margin-top: 10px;
+        margin-left: 0;
+      }
+
+      p {
+        margin-left: 0;
+      }
+
+      .new-p {
+        margin-top: 30px;
+      }
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+
+      li {
+        margin: 5px 0;
+        cursor: pointer;
+
+        &:hover {
+          text-decoration: underline;
+        }
+      }
+    }
+
+    .footer-wer {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .footer-right {
+      text-align: left;
+
+      .footer-new {
+        color: rgba(255, 255, 255, 1);
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 16px;
+
+        p {
+          display: flex;
+          gap: 20px;
+        }
+      }
+
+      .iconca {
+        display: flex;
+        gap: 20px;
+
+        img {
+          width: 30px;
+        }
+      }
+
+      .social-icons {
+        display: flex;
+        gap: 10px;
+        margin-top: 10px;
+
+        svg {
+          cursor: pointer;
+          font-size: 20px;
+          transition: 0.3s;
+
+          &:hover {
+            transform: scale(1.1);
+            color: #00c6a7;
+          }
+        }
+      }
+    }
+  }
+
+  /* ======================================
+     📌 А Д А П Т И В
+  ====================================== */
+
+  /* 🖥 1280px — чоң ноутбуктар */
+  @media (max-width: 1280px) {
+    padding: 0px 80px;
+
+    .footer-top {
+      padding: 40px;
+    }
+
+    .footer-bottom {
+      justify-content: center;
+      text-align: center;
+    }
+  }
+
+  /* 💻 1024px — кадимки ноутбуктар / чоң планшеттер */
+  @media (max-width: 1024px) {
+    padding: 0px 50px;
+
+    .footer-top {
+      h3 {
+        padding: 0;
+      }
+    }
+
+    .footer-bottom {
+      flex-direction: column;
+      text-align: center;
+
+      .footer-right {
+        align-items: center;
+      }
+    }
+  }
+
+  /* 📱 768px — планшеттер */
+  @media (max-width: 768px) {
+    padding: 0px 30px;
+
+    .footer-top {
+      padding: 30px;
+
+      .footer-form {
+        input {
+          width: 100%;
+        }
+
+        button {
+          width: 100%;
+        }
+      }
+    }
+
+    .footer-bottom {
+      gap: 30px;
+
+      .footer-left {
+        text-align: center;
+      }
+
+      .footer-right {
+        text-align: center;
+
+        .footer-new p {
+          justify-content: center;
+        }
+
+        .iconca {
+          justify-content: center;
+        }
+
+        .social-icons {
+          justify-content: center;
+        }
+      }
+    }
+  }
+
+  /* 📱 480px — телефондор */
+  @media (max-width: 480px) {
+    padding: 0px 15px;
+
+    .footer-top {
+      padding: 20px;
+
+      h3 {
+        font-size: 18px;
+      }
+
+      .footer-form {
+        gap: 15px;
+
+        input {
+          height: 45px;
+        }
+
+        button {
+          height: 45px;
+        }
+      }
+    }
+
+    .footer-bottom {
+      text-align: center;
+
+      .footer-left img {
+        width: 120px;
+      }
+
+      .footer-new p {
+        flex-direction: column;
+        gap: 5px;
+      }
+    }
+  }
+}

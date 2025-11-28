@@ -1,0 +1,260 @@
+.wrapper {
+  width: 100%;
+  font-family: 'Inter', sans-serif;
+  background: #f6fbfa;
+}
+
+.banner-01 {
+  width: 100%;
+  padding: 40px 60px;
+  box-sizing: border-box;
+  // display: none;
+
+  .banner-inner {
+    max-width: 1480px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 420px 320px; 
+    gap: 24px;
+    align-items: start;
+  }
+
+ 
+  .left {
+    .new-text {
+      padding-top: 12px;
+
+      h1 {
+        color: #0b2a6a; 
+        font-size: 36px;
+        margin: 0 0 6px 0;
+        font-weight: 700;
+      }
+
+      h5 {
+        color: #0b2a6a;
+        font-size: 20px;
+        font-weight: 400;
+        margin: 0;
+      }
+
+      p.desc {
+        color: #6f8592;
+        margin-top: 18px;
+        line-height: 1.45;
+        max-width: 420px;
+      }
+    }
+
+    .new-button {
+      margin-top: 28px;
+
+      .btn-1 {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 12px 22px;
+        background: linear-gradient(180deg,#142a78,#0b2a6a);
+        color: #fff;
+        border-radius: 28px;
+        border: none;
+        cursor: pointer;
+        box-shadow: 0 18px 30px rgba(11,42,106,0.18);
+        font-weight: 700;
+      }
+
+      .btn-1 svg { width: 18px; height: 18px; fill: #fff; }
+    }
+  }
+
+ 
+  .center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    .product-wrap {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .product-img {
+      width: 200px;
+      object-fit: contain;
+    }
+
+    .new-nivea {
+      background: #ff7f95; 
+      color: #fff;
+      border-radius: 12px;
+      padding: 22px;
+      width: 220px;
+      text-align: center;
+      box-shadow: 0 8px 30px rgba(252,100,125,0.18);
+
+      @media (max-width: 590px) {
+        display: none;
+      }
+
+      p { margin: 0; font-size: 13px; opacity: 0.95; }
+      h1 { margin: 8px 0 12px 0; font-size: 22px; font-weight: 700; }
+      img { width: 150px; display: block; margin: 0 auto 10px; }
+      .catalog-btn {
+        background: #ff844f;
+        border: none;
+        padding: 10px 14px;
+        border-radius: 24px;
+        color: white;
+        font-weight: 700;
+        cursor: pointer;
+      }
+      .img-00 {
+        width: 22px;
+        margin-top: 10px;
+      }
+    }
+  }
+
+ 
+  .right {
+    .small-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .small-card {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      background: #fff;
+      padding: 12px;
+      border-radius: 8px;
+      box-shadow: 0 4px 16px rgba(46,60,77,0.04);
+      min-height: 80px;
+    }
+
+    .left-thumb img {
+      width: 64px;
+      height: 64px;
+      object-fit: contain;
+    }
+
+    .content {
+      flex: 1;
+
+      .hit {
+        display: inline-block;
+        background: #ff6b6b;
+        color: white;
+        padding: 4px 8px;
+        font-size: 12px;
+        font-weight: 700;
+        border-radius: 16px;
+      }
+
+      .title {
+        margin: 6px 0 4px 0;
+        color: #4f4f4f;
+        font-size: 13px;
+        line-height: 1.2;
+      }
+
+      .price-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .price {
+        color: #222;
+        font-weight: 800;
+      }
+
+      .stars img {
+        width: 14px;
+        margin-left: 3px;
+      }
+    }
+  }
+}
+
+
+@media (max-width: 1280px) {
+  .banner-01 {
+    padding: 30px 30px;
+
+    .banner-inner {
+      grid-template-columns: 1fr 350px;  
+      gap: 20px;
+    }
+
+    .right {
+      display: none;  
+    }
+
+    .left .new-text h1 { font-size: 30px; }
+    .left .new-text h5 { font-size: 18px; }
+
+    .center .product-img { width: 170px; }
+
+    .new-nivea {
+      width: 200px;
+      padding: 18px;
+      h1 { font-size: 20px; }
+      img { width: 130px; }
+    }
+  }
+}
+
+@media (max-width: 360px) {
+  .banner-01 {
+    padding: 16px 12px;
+
+    .banner-inner {
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+   
+    .left .new-text h1 {
+      font-size: 22px;
+      line-height: 1.2;
+    }
+
+    .left .new-text h5 { font-size: 14px; }
+    .left .new-text p.desc { font-size: 13px; max-width: 100%; }
+
+    .new-button .btn-1 {
+      padding: 8px 12px;
+      font-size: 13px;
+      border-radius: 18px;
+      gap: 6px;
+    }
+
+    .center .product-wrap {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .center .product-img {
+      width: 120px;
+    }
+
+    .new-nivea {
+      width: 100%;
+      padding: 14px;
+      h1 { font-size: 16px; }
+      p { font-size: 12px; }
+      img { width: 90px; }
+      .catalog-btn {
+        width: 100%;
+        padding: 10px 12px;
+        font-size: 14px;
+      }
+    }
+  }
+}
+

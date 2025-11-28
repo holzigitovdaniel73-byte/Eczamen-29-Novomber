@@ -1,0 +1,327 @@
+/* Akcii.scss */
+
+$app-bg: #f6f8fb;
+$primary-color: #4caf50;
+$secondary-color: #2196f3;
+$text-color: #333;
+$card-bg: #fff;
+$border-radius: 12px;
+$box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+$sidebar-width: 220px;
+
+.app {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: $app-bg;
+  min-height: 100vh;
+
+  .site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    background-color: $primary-color;
+    color: #fff;
+    border-radius: 0 0 $border-radius $border-radius;
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+
+      .logo {
+        background-color: #fff;
+        color: $primary-color;
+        font-weight: bold;
+        font-size: 28px;
+        width: 50px;
+        height: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 50%;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 22px;
+      }
+
+      .lead {
+        margin: 0;
+        font-size: 14px;
+        opacity: 0.9;
+      }
+    }
+
+    .controls {
+      display: flex;
+      gap: 10px;
+
+      input, select {
+        padding: 8px 10px;
+        border-radius: 6px;
+        border: none;
+        font-size: 14px;
+      }
+
+      select {
+        cursor: pointer;
+      }
+    }
+  }
+
+  .content {
+    display: flex;
+    padding: 50px 10px;
+    gap: 50px;
+
+    .sidebar {
+      width: $sidebar-width;
+      background-color: $card-bg;
+      padding: 20px;
+      border-radius: $border-radius;
+      box-shadow: $box-shadow;
+
+      h3 {
+        margin-top: 0;
+        margin-bottom: 15px;
+        color: $secondary-color;
+      }
+
+      ul {
+        list-style: none;
+        padding: 0;
+        margin: 0 0 20px 0;
+
+        li {
+          padding: 8px 12px;
+          border-radius: 8px;
+          cursor: pointer;
+          transition: 0.3s;
+          margin-bottom: 5px;
+
+          &:hover, &.active {
+            background-color: $secondary-color;
+            color: #fff;
+          }
+        }
+      }
+
+      .contact-card {
+        padding: 12px;
+        border-top: 1px solid #ddd;
+        p {
+          margin: 5px 0;
+          a {
+            color: $primary-color;
+            text-decoration: none;
+            &:hover {
+              text-decoration: underline;
+            }
+          }
+        }
+      }
+    }
+
+    .product-grid {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      gap: 50px;
+
+      .product-card {
+        background-color: $card-bg;
+        border-radius: $border-radius;
+        box-shadow: $box-shadow;
+        padding: 15px;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        transition: transform 0.2s, box-shadow 0.2s;
+
+        &:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+        }
+
+        .product-img {
+          width: 100%;
+          height: 120px;
+          object-fit: cover;
+          border-radius: $border-radius;
+        }
+
+        h4 {
+          margin: 0;
+          font-size: 16px;
+          color: $text-color;
+        }
+
+        .price {
+          font-weight: bold;
+          color: $primary-color;
+        }
+
+        .order-btn {
+          padding: 8px 12px;
+          border: none;
+          border-radius: 8px;
+          background-color: $secondary-color;
+          color: #fff;
+          cursor: pointer;
+          font-size: 14px;
+          transition: 0.3s;
+
+          &:hover {
+            background-color: darken($secondary-color, 10%);
+          }
+        }
+      }
+
+      .empty {
+        grid-column: 1 / -1;
+        text-align: center;
+        color: #777;
+        font-size: 16px;
+      }
+    }
+  }
+}
+/* ===============================
+      💻 Ноутбуктар үчүн адаптив
+================================ */
+@media (max-width: 1280px) {
+  .app {
+    .site-header {
+      padding: 15px 20px;
+      flex-wrap: wrap;
+
+      .brand h1 {
+        font-size: 18px;
+        flex-wrap: wrap;
+      }
+
+      .controls {
+        input,
+        select {
+          font-size: 13px;
+          padding: 6px 8px;
+        }
+      }
+    }
+
+    .content {
+      padding: 30px 10px;
+      gap: 30px;
+
+      .sidebar {
+        width: 180px;
+        padding: 15px;
+
+        h3 {
+          font-size: 18px;
+        }
+
+        ul li {
+          font-size: 14px;
+          padding: 6px 10px;
+        }
+      }
+
+      .product-grid {
+        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+        gap: 30px;
+
+        .product-card {
+          padding: 12px;
+
+          .product-img {
+            height: 110px;
+          }
+        }
+      }
+    }
+  }
+}
+
+/* ===============================
+      📱 Телефондор үчүн адаптив
+================================ */
+@media (max-width: 360px) {
+  .app {
+    .site-header {
+      flex-direction: column;
+      gap: 12px;
+      padding: 15px;
+
+      .brand {
+        flex-direction: column;
+        gap: 5px;
+
+        h1 {
+          font-size: 18px;
+          text-align: center;
+        }
+
+        .lead {
+          font-size: 12px;
+          text-align: center;
+        }
+      }
+
+      .controls {
+        width: 100%;
+        flex-direction: column;
+
+        input,
+        select {
+          width: 100%;
+        }
+      }
+    }
+
+    .content {
+      flex-direction: column;
+      padding: 20px 10px;
+      gap: 20px;
+
+      .sidebar {
+        width: 100%;
+        padding: 15px;
+
+        ul li {
+          font-size: 14px;
+        }
+      }
+
+      .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+
+        .product-card {
+          padding: 10px;
+
+          h4 {
+            font-size: 14px;
+          }
+
+          .product-img {
+            height: 90px;
+          }
+
+          .price {
+            font-size: 14px;
+          }
+
+          .order-btn {
+            font-size: 12px;
+            padding: 6px 8px;
+          }
+        }
+      }
+    }
+  }
+}
+
+

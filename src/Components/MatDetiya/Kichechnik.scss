@@ -1,0 +1,160 @@
+
+$phone: 360px;
+$tablet: 768px;
+$laptop: 1280px;
+
+.site {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+
+header {
+  flex-wrap: wrap;
+  gap: 10px;
+
+  .brand {
+    flex: 1 1 auto;
+    min-width: 200px;
+
+    .logo {
+      width: 50px;
+      height: 50px;
+    }
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    a.btn {
+      padding: 6px 12px;
+      font-size: 14px;
+    }
+  }
+}
+
+
+.hero {
+  flex-direction: column;
+
+  .hero-card {
+    width: 100%;
+    padding: 16px;
+
+    h1 {
+      font-size: 22px;
+    }
+
+    p {
+      font-size: 14px;
+    }
+
+    .stats {
+      flex-direction: column;
+      gap: 8px;
+
+      .stat strong {
+        font-size: 18px;
+      }
+    }
+
+    .btn {
+      padding: 8px 12px;
+      font-size: 14px;
+    }
+
+    .hero-image {
+      width: 100%;
+      height: auto;
+      margin-top: 12px;
+    }
+  }
+}
+
+
+section.grid.two {
+  grid-template-columns: 1fr;
+  gap: 16px;
+
+  .services {
+    flex-direction: column;
+
+    .service {
+      width: 100%;
+      img {
+        width: 100%;
+        height: auto;
+      }
+    }
+  }
+}
+
+
+.registration {
+  .hero-card {
+    width: 100%;
+    padding: 16px;
+
+    form {
+      input {
+        width: 100%;
+        padding: 10px;
+      }
+
+      .btn {
+        width: 100%;
+        padding: 10px;
+      }
+    }
+  }
+}
+
+
+@media (min-width: $phone) {
+  header nav a {
+    font-size: 14px;
+  }
+}
+
+@media (min-width: $tablet) {
+  .hero {
+    flex-direction: row;
+    gap: 20px;
+  }
+
+  section.grid.two {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .services {
+    flex-direction: row;
+    gap: 20px;
+  }
+
+  .registration .hero-card form input {
+    padding: 12px;
+  }
+}
+
+@media (max-width: $laptop) {
+  .site {
+    padding: 0 24px;
+  }
+
+  header {
+    justify-content: space-between;
+  }
+
+  .hero-card h1 {
+    font-size: 26px;
+  }
+
+  .hero-card p {
+    font-size: 16px;
+  }
+}
+

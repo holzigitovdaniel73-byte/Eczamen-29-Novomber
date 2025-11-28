@@ -1,0 +1,41 @@
+.spasibo-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 70vh;
+  background: #f8f8f8;
+}
+
+.spasibo-box {
+  background: white;
+  padding: 40px 60px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+}
+
+.spasibo-box h1 {
+  color: #2ecc71;
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.spasibo-box p {
+  color: #555;
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.back-btn {
+  background: #2ecc71;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: #27ae60;
+}

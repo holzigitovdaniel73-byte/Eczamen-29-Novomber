@@ -1,0 +1,209 @@
+$main-bg: #f5f5f5;
+$card-bg: #ffffff;
+$category-bg: #f9f9f9;
+$border-color: #eeeeee;
+$link-color: #007bff;
+$text-color: #333333;
+$secondary-text-color: #666666;
+
+.wrapper {
+    background-color: $main-bg;
+}
+
+.new-baza {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+    gap: 20px;
+}
+
+.new-znany,
+.new-baza>div:nth-child(2),
+.new-crasota {
+    flex: 1 1 31%;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: transparent;
+    padding: 0;
+}
+
+
+.new-znany {
+    background-color: $card-bg;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+
+
+.vitamin,
+.bad,
+.medtovary,
+.lizny,
+.new-linzy,
+.gigiena,
+.zootovary,
+.medtehnica {
+    background-color: $card-bg;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+
+    a {
+        text-decoration: none;
+    }
+}
+
+.vitamin,
+.medtovary,
+.gigiena {
+    background-color: $category-bg;
+}
+
+.bad,
+.lizny,
+.zootovary,
+.new-linzy,
+.medtehnica {
+    background-color: $card-bg;
+}
+
+
+.new-znany img,
+.vitamin img,
+.bad img,
+.medtovary img,
+.lizny img,
+.new-linzy img,
+.gigiena img,
+.zootovary img,
+.medtehnica img {
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+h1 {
+    font-size: 18px;
+    font-weight: 600;
+    color: $text-color;
+    display: inline-block;
+    margin: 0 0 10px 0;
+}
+
+.new-znany a,
+.vitamin a,
+.bad p,
+.medtovary p,
+.lizny a,
+.new-linzy a,
+.gigiena p,
+.zootovary p,
+.medtehnica p {
+    display: block;
+    text-decoration: none;
+    font-size: 14px;
+    color: $secondary-text-color;
+    margin: 5px 0;
+    transition: color 0.2s;
+}
+
+.new-znany a:hover,
+.vitamin a:hover,
+.bad p:hover,
+.medtovary p:hover,
+.lizny a:hover,
+.new-linzy a:hover,
+.gigiena p:hover,
+.zootovary p:hover,
+.medtehnica p:hover {
+    color: $link-color;
+}
+
+span {
+    display: block;
+    margin-top: 10px;
+    color: $link-color;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    border-top: 1px solid $border-color;
+    padding-top: 10px;
+}
+
+.new-znany>img,
+.vitamin>img,
+.bad>img,
+.medtovary>img,
+.lizny>img,
+.new-linzy>img,
+.gigiena>img,
+.zootovary>img,
+.medtehnica>img {
+    float: left;
+}
+
+.new-znany h1,
+.vitamin h1,
+.bad h1,
+.medtovary h1,
+.lizny h1,
+.new-linzy h1,
+.gigiena h1,
+.zootovary h1,
+.medtehnica h1 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    display: block;
+    overflow: hidden;
+}
+
+
+
+@media (max-width: 1728px) {
+    .new-baza {
+        gap: 15px;
+    }
+
+    .new-znany,
+    .new-baza>div:nth-child(2),
+    .new-crasota {
+        flex: 1 1 48%; 
+        min-width: 300px;
+    }
+}
+
+@media (max-width: 884px) {
+    .new-baza {
+        padding: 0 10px;
+    }
+
+    .new-znany,
+    .new-baza>div:nth-child(2),
+    .new-crasota {
+        flex: 1 1 100%; 
+        min-width: 100%;
+        gap: 15px;
+    }
+
+
+    .bad,
+    .gigiena,
+    .zootovary,
+    .medtehnica {
+        margin-top: 15px;
+    }
+
+   
+    .lizny,
+    .new-linzy {
+        margin-top: 15px;
+    }
+}

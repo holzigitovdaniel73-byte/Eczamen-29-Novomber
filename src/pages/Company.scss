@@ -1,0 +1,208 @@
+.new-company {
+    width: 100%;
+    max-width: 1400px; 
+    margin: 0 auto; 
+    padding: 40px 20px; 
+
+    h1 {
+        color: #394045; 
+        font-size: 36px;
+        font-weight: 700;
+        line-height: 1.2;
+        margin-bottom: 30px;
+    }
+
+  
+    .new-text {
+        display: flex;
+        gap: 30px;
+        margin-bottom: 40px;
+
+        > div {
+            flex: 1; 
+            transition: background-color 0.3s;
+            padding: 20px; 
+
+            &:hover {
+                background-color: rgba(47, 211, 174, 0.1); 
+            }
+
+            p {
+                color: #4f4f4f;
+                font-size: 14px;
+                font-weight: 400;
+                line-height: 1.6; 
+                padding: 0; 
+            }
+        }
+
+        .text-2 {
+            .new-img {
+                display: flex;
+                flex-direction: column; 
+                gap: 15px; 
+                margin-bottom: 15px;
+
+                img {
+                    width: 7px; 
+                    height: 7px;
+                }
+            }
+            
+            p {
+                padding-top: 10px; 
+            }
+        }
+        
+        .text-1 p, .text-3 p {
+            padding: 10px 0; 
+        }
+    }
+
+    .new-text-02 {
+        
+        .text-1 {
+            p {
+                padding: 0 0 20px 0; 
+                color: #4f4f4f;
+                font-size: 14px;
+                line-height: 1.6;
+            }
+            &:hover {
+                background-color: rgba(47, 211, 174, 0.1);
+            }
+        }
+
+        .text-2 {
+            width: 100%; 
+            height: auto; 
+            margin: 20px 0; 
+            border-radius: 5px;
+            background: linear-gradient(45deg, rgba(1, 29, 113, 0.05), rgba(47, 211, 174, 0.05) 100%);
+            display: flex; 
+            align-items: center; 
+            padding: 20px; 
+
+            &:hover {
+                background: rgba(1, 29, 113, 0.08); 
+            }
+
+            img {
+                padding: 0; 
+                width: 24px; 
+                height: 24px;
+                margin-right: 20px;
+                flex-shrink: 0; 
+            }
+            
+            p {
+                position: static; 
+                padding: 0; 
+                color: #4f4f4f;
+                font-size: 14px;
+                line-height: 1.6;
+                flex-grow: 1;
+            }
+        }
+
+        .text-3 {
+            padding: 20px 0;
+            &:hover {
+                background-color: rgba(47, 211, 174, 0.1);
+            }
+            p {
+                padding: 0;
+                color: #4f4f4f;
+                font-size: 14px;
+                line-height: 1.6;
+            }
+        }
+
+        .text-4 {
+            margin-top: 30px;
+            
+            h1 {
+                display: inline-block; 
+                color: #2fd3ae; 
+                font-size: 14px;
+                font-weight: 700;
+                letter-spacing: 0.05em; 
+                text-transform: uppercase;
+                cursor: pointer;
+                padding-bottom: 5px;
+                border-bottom: 1px dashed #2fd3ae;
+                margin: 0;
+            }
+       
+        }
+    }
+}
+
+
+@media (max-width: 1728px) {
+    .new-company {
+        padding: 40px 15px; 
+    }
+    
+    .new-text {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 884px) {
+    .new-text {
+        flex-wrap: wrap; 
+        gap: 30px;
+
+        > div {
+            flex-basis: calc(50% - 15px); 
+        }
+
+        .text-3 {
+            flex-basis: 100%;
+        }
+    }
+    
+    .new-company h1 {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .new-text {
+        flex-direction: column; 
+        gap: 20px;
+        
+        > div {
+            flex-basis: 100%; 
+        }
+    }
+    
+    .new-company h1 {
+        font-size: 26px;
+    }
+
+    .new-text-02 {
+        .text-2 {
+            flex-direction: column; 
+            align-items: flex-start;
+            
+            img {
+                margin-bottom: 10px;
+            }
+            p {
+                line-height: 1.5; 
+            }
+        }
+    }
+}
+
+
+@media (max-width: 576px) {
+    .new-company {
+        padding: 20px 10px;
+    }
+    .new-company h1 {
+        font-size: 22px;
+    }
+}

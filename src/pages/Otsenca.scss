@@ -1,0 +1,466 @@
+.wrapper {
+    width: 100%;
+    font-family: 'Inter', sans-serif;
+}
+
+.new-otsenci {
+    width: 1520px;
+    height: 505px;
+    
+    padding: 80px 80px;
+    margin: 0 auto;
+    position: relative;
+
+    .srednay {
+        width: 378px;
+        height: 345px;
+        border-radius: 5px;
+        box-shadow: 0px 100px 100px 0px rgba(0, 0, 0, 0.05);
+        background: rgba(255, 255, 255, 1);
+
+        h3 {
+            padding: 45px 60px;
+            color: rgba(51, 51, 51, 1);
+            font-size: 24px;
+            font-weight: 700;
+            line-height: 100%;
+            letter-spacing: 0%;
+            text-align: left;
+        }
+
+        h1 {
+            position: absolute;
+            top: 125px;
+            left: 310px;
+            color: rgba(51, 51, 51, 1);
+            font-size: 64px;
+            font-weight: 700;
+            line-height: 100%;
+            letter-spacing: 0%;
+            text-align: center;
+        }
+
+        .iconca-jyldyz {
+            position: absolute;
+            top: 185px;
+            left: 308px;
+        }
+
+        p {
+            color: rgba(79, 79, 79, 1);
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 100%;
+            letter-spacing: 0%;
+            text-align: center;
+        }
+
+        button {
+            position: absolute;
+            top: 330px;
+            left: 170px;
+            width: 200px;
+            height: 46px;
+            border-radius: 50px;
+            background-color: rgba(47, 211, 174, 1);
+            color: rgba(255, 255, 255, 1);
+            border: none;
+            box-shadow: 0px 40px 40px 0px rgba(0, 0, 0, 0.2);
+            font-size: 14px;
+            font-weight: 700;
+            line-height: 100%;
+            padding: 15px 31px;
+            letter-spacing: 5%;
+            text-align: left;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: 0.3s;
+
+            &:hover {
+                background-color: #2eb19a;
+                transform: scale(1.05);
+            }
+        }
+    }
+
+    .new-text {
+        .new-commentary {
+            position: absolute;
+            top: 80px;
+            left: 500px;
+            width: 902px;
+            height: 79px;
+
+            h4 {
+                font-size: 18px;
+                font-weight: 700;
+                line-height: 100%;
+                text-align: left;
+            }
+
+            .img {
+                position: absolute;
+                top: 0px;
+                left: 250px;
+            }
+
+            p {
+                position: absolute;
+                top: 30px;
+                color: rgba(79, 79, 79, 1);
+                font-size: 14px;
+                font-weight: 400;
+                line-height: 24px;
+                text-align: left;
+            }
+        }
+
+        .new-commentary-2 {
+            position: absolute;
+            top: 190px;
+            left: 500px;
+            width: 902px;
+            height: 79px;
+
+            h4 {
+                font-size: 18px;
+                font-weight: 700;
+                line-height: 100%;
+                text-align: left;
+            }
+
+            .img {
+                position: absolute;
+                top: 0px;
+                left: 250px;
+            }
+
+            p {
+                position: absolute;
+                top: 30px;
+                color: rgba(79, 79, 79, 1);
+                font-size: 14px;
+                font-weight: 400;
+                line-height: 24px;
+                text-align: left;
+            }
+        }
+    }
+
+    .new-commentary-3 {
+        position: absolute;
+        top: 300px;
+        left: 500px;
+        width: 902px;
+        height: 79px;
+
+        h4 {
+            font-size: 18px;
+            font-weight: 700;
+            line-height: 100%;
+            text-align: left;
+        }
+
+        .img {
+            position: absolute;
+            top: 0px;
+            left: 250px;
+        }
+
+        p {
+            position: absolute;
+            top: 30px;
+            color: rgba(79, 79, 79, 1);
+            font-size: 14px;
+            font-weight: 400;
+            line-height: 24px;
+            text-align: left;
+        }
+    }
+
+    .new-otzyv {
+        width: 180px;
+        height: 16px;
+
+        img {
+            position: absolute;
+            top: 410px;
+            left: 500px;
+        }
+
+        h1 {
+            position: absolute;
+            top: 410px;
+            left: 520px;
+            color: rgba(47, 211, 174, 1);
+            font-size: 14px;
+            font-weight: 700;
+            line-height: 100%;
+            letter-spacing: 5%;
+            text-align: left;
+            text-transform: uppercase;
+        }
+    }
+}
+
+/* ✅ УЛАНТЫЛГАН БӨЛҮМ — модалка үчүн */
+.modal-otzyv {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+.modal-content {
+    width: 460px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    animation: slideUp 0.3s ease-in-out;
+
+    h2 {
+        font-size: 22px;
+        font-weight: 700;
+        color: #333;
+        margin-bottom: 15px;
+        text-align: center;
+    }
+
+    textarea {
+        width: 100%;
+        height: 150px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        padding: 10px;
+        font-size: 15px;
+        resize: none;
+        outline: none;
+        transition: 0.3s;
+
+        &:focus {
+            border-color: rgba(47, 211, 174, 1);
+            box-shadow: 0 0 6px rgba(47, 211, 174, 0.4);
+        }
+    }
+
+    .modal-btns {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 20px;
+
+        button {
+            width: 48%;
+            padding: 10px;
+            border-radius: 8px;
+            border: none;
+            font-weight: 700;
+            font-size: 15px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .send {
+            background: rgba(47, 211, 174, 1);
+            color: #fff;
+
+            &:hover {
+                background: #27b99d;
+            }
+        }
+
+        .close {
+            background: #f44336;
+            color: #fff;
+
+            &:hover {
+                background: #d6362b;
+            }
+        }
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { transform: translateY(40px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+
+
+
+@media (max-width: 1280px) {
+  .new-otsenci {
+    width: 100%;
+    height: auto;
+    padding: 40px 40px;
+
+    .srednay {
+      width: 320px;
+      height: auto;
+      padding-bottom: 40px;
+
+      h3 {
+        font-size: 20px;
+        padding: 30px 40px;
+      }
+
+      h1 {
+        top: 110px;
+        left: 250px;
+        font-size: 48px;
+      }
+
+      .iconca-jyldyz {
+        top: 160px;
+        left: 248px;
+      }
+
+      p {
+        font-size: 14px;
+        margin-top: 20px;
+      }
+
+      button {
+        top: 300px;
+        left: 140px;
+        width: 180px;
+        height: 40px;
+        font-size: 12px;
+      }
+    }
+
+    .new-text {
+      .new-commentary {
+        left: 400px;
+        width: 760px;
+
+        .img {
+          left: 200px;
+        }
+
+        p {
+          width: 100%;
+        }
+      }
+
+      .new-otzyv img {
+        left: 400px;
+      }
+      .new-otzyv h1 {
+        left: 430px;
+      }
+    }
+  }
+
+  .modal-content {
+    width: 420px;
+  }
+}
+
+@media (max-width: 360px) {
+  .new-otsenci {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+
+    .srednay {
+      width: 100%;
+      height: auto;
+      padding: 20px;
+      position: relative;
+
+      h3 {
+        padding: 0;
+        font-size: 18px;
+        text-align: center;
+      }
+
+      h1 {
+        position: static;
+        margin: 10px 0;
+        text-align: center;
+        font-size: 40px;
+      }
+
+      .iconca-jyldyz {
+        position: static;
+        margin: 0 auto 10px;
+        display: flex;
+        justify-content: center;
+      }
+
+      p {
+        text-align: center;
+        line-height: 18px;
+      }
+
+      button {
+        position: static;
+        margin: 20px auto 0;
+        width: 100%;
+      }
+    }
+
+    .new-text {
+      width: 100%;
+
+      .new-commentary {
+        position: static;
+        width: 100%;
+        height: auto;
+        margin-bottom: 20px;
+
+        h4 {
+          font-size: 16px;
+        }
+
+        .img {
+          position: static;
+          margin: 5px 0;
+        }
+
+        p {
+          position: static;
+          line-height: 20px;
+          font-size: 13px;
+        }
+      }
+
+      .new-otzyv {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-top: 10px;
+
+        img {
+          position: static;
+        }
+
+        h1 {
+          position: static;
+          font-size: 13px;
+        }
+      }
+    }
+  }
+
+  .modal-content {
+    width: 90%;
+  }
+}
